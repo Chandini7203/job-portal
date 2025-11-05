@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Job Portal • Find Your Dream Job</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Inter:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><i class="fa-solid fa-rocket"></i> CareerLaunch</div>
+    <div class="nav-links">
+      <a href="#hero" class="nav-btn active" id="homeLink">Home</a>
+      <a href="#jobs" class="nav-btn" id="jobsLink">Jobs</a>
+      <a href="#" class="nav-btn" id="loginLink">Login</a>
+      <a href="#" class="nav-btn" id="signupLink">Sign Up</a>
+    </div>
+  </nav>
+  <header class="hero-section" id="hero">
+    <div class="hero-content">
+      <h1>Find <span class="highlight">Dream Jobs</span><br/>At Top Companies</h1>
+      <p>Browse curated openings, apply easily, and boost your career—all in one premium platform.</p>
+      <button class="explore-btn"><i class="fa-solid fa-magnifying-glass"></i> Explore Jobs</button>
+    </div>
+    <div class="hero-img">
+      <!-- Optionally add: <img src="assets/job-search.svg" alt="Job Search" /> -->
+    </div>
+  </header>
+  <main>
+    <section class="job-board" id="jobs">
+      <h2 class="section-title"><i class="fa-regular fa-compass"></i> Featured Opportunities</h2>
+      <div id="jobCards" class="job-cards">
+        <!-- Dynamic job cards will appear here -->
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-content">
+      <span>&copy; 2025 CareerLaunch. Crafted with <i class="fa-solid fa-heart"></i> for job seekers.</span>
+      <span>
+        <a href="#" class="footer-link"><i class="fa-brands fa-github"></i> GitHub</a>
+        <a href="#" class="footer-link"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- Modal (reused for Apply, Login, Signup) -->
+  <div id="appModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <h3 class="modal-title"><i class="fa-solid fa-paper-plane"></i> Apply Now</h3>
+      <form id="applyForm">
+        <label for="applicantName">Your Name</label>
+        <input type="text" id="applicantName" required placeholder="Enter your name"/>
+        <label for="applicantEmail">Email</label>
+        <input type="email" id="applicantEmail" required placeholder="Enter your email"/>
+        <label for="applicantResume">Resume URL</label>
+        <input type="url" id="applicantResume" required placeholder="Link to Google Drive or Dropbox"/>
+        <button type="submit" class="apply-btn"><i class="fa-solid fa-check"></i> Submit Application</button>
+      </form>
+      <div id="appMessage"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
